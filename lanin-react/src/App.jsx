@@ -1,33 +1,22 @@
-import React, { useState } from 'react';
+import React from 'react'
+import DarkMode from './componets/DarkMode'
+import { Home } from './componets/Home'
+import UseEffectExample from './componets/UseEffectExample'
+import Headder from './componets/Headder'
+import ChangeTheme from './componets/ChangeTheme'
 
-const Counter = () => {
-    const [count, setCount] = useState(0);
 
-    const increment = () => {
-        if (count < 10) {
-            setCount(count + 1);
-        }
-    };
+const App = () => {
+  return (
+    <div>
+       <Home></Home>
+       <UseEffectExample></UseEffectExample>
+       <DarkMode></DarkMode>
+       <Headder></Headder>
+       <ChangeTheme></ChangeTheme>
+    
+    </div>
+  )
+}
 
-    const decrement = () => {
-        if (count > 0) {
-            setCount(count - 1);
-        }
-    };
-
-    const reset = () => {
-        setCount(0);
-    };
-
-    return (
-        <>
-            <h1>{count}</h1>
-
-            <button onClick={increment}>Increment</button>
-            <button onClick={decrement}>Decrement</button>
-            <button onClick={reset}>Reset</button>
-        </>
-    );
-};
-
-export default Counter;
+export default App
